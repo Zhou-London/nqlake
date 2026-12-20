@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "nqlake": {
+      "url": "http://127.0.0.1:40021/api/mcp",
+      "headers": {
+        "Authorization": "Bearer nqlake123"
+      }
+    }
+  }
+}
